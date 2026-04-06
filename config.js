@@ -12,10 +12,10 @@ const pkg = JSON.parse(fs.readFileSync('./package.json', 'utf-8'))
 const moduleCache = new NodeCache({ stdTTL: 300 });
 
 /*⭑⭒━━━✦❘༻☾⋆⁺₊✧ 𝓿𝓪𝓻𝓮𝓫𝓸𝓽 ✧₊⁺⋆☽༺❘✦━━━⭒⭑*/
-
+global.prefisso: '!'
 global.sam = ['212679283897',]
 global.owner = [
-  ['212679283897', 'Endy', true],
+  ['393501989497', 'Endy', true],
   ['212722652082', 'medalis', true],
   ['393926427789', 'cristian', true],
   ['5511967898841', 'ksav', true],
